@@ -1,0 +1,17 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "python-envs.pythonProjects": [],
+    "sqltools.connections": [
+        {
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "Referidos DB (Docker)",
+            "database": "referidos_ads_db",
+            "username": "referidos_user",
+            "password": "secure_password_123"
+        }
+    ]
+}

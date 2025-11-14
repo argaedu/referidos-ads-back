@@ -1,0 +1,11 @@
+
+# Crea la estructura básica del proyecto
+mkdir -p frontend/{app,scraper,scripts}
+touch README.md
+touch .gitignore
+touch pyproject.toml
+touch frontend/app/main.py
+touch frontend/app/models.py
+touch frontend/app/database.py
+touch docker-compose.yml
+touch Dockerfile
